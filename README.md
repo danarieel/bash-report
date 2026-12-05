@@ -4,6 +4,11 @@
 
 ---
 
+> **Статус проекта:** legacy-репозиторий. Актуальная поддерживаемая копия `bash-report` находится в [`infra-lab/bash-report`](https://github.com/danarieel/infra-lab/tree/main/bash-report). Дальнейшее развитие и исправления этой утилиты ведутся в `infra-lab`; этот репозиторий сохранён как отдельный учебный снимок и история проекта.
+>
+> **Project status:** legacy repository. The maintained copy of `bash-report` lives in [`infra-lab/bash-report`](https://github.com/danarieel/infra-lab/tree/main/bash-report). Future development and fixes are made in `infra-lab`; this repository remains as a standalone learning snapshot and project history.
+
+
 ## Русский
 
 Сводка по `access.log` nginx: число запросов, коды ответов, топ URL и IP. Bash + awk, готов к запуску по cron.
